@@ -2,7 +2,7 @@
 
 Ten prospective accounts scored from 10-K-style financials into **Pursue / Watch / Avoid**. Every number on the page is derived; move a weight slider and the rankings re-compute.
 
-**[▶ Open it](https://abenezer0101.github.io/projects/account-intelligence-v2/)** · `node test_score.mjs` — 28 tests
+**[▶ Open it](https://abenezer0101.github.io/projects/account-intelligence/)** · `node test_score.mjs` — 28 tests
 
 ![Account Intelligence](screenshot.png)
 
