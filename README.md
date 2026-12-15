@@ -1,9 +1,12 @@
 # Portfolio Projects
 
-Data, analytics, and application builds.
+Start with [Sales Funnel and Conversion](https://abenezer0101.github.io/projects/sales-funnel-dashboard/) to compare four acquisition channels, or [Account Intelligence](https://abenezer0101.github.io/projects/account-intelligence/) to rank ten fictional companies. Both demos use sample data.
+
+[Browse the full portfolio](https://abenezer0101.github.io/projects/)
 
 | Project | Stack | What it is |
 |---|---|---|
+| [Account Intelligence](./account-intelligence/) | JavaScript | Rank ten fictional accounts and see how the results change when you adjust the scoring weights. |
 | [US Population & Income Correlations](./us-population-income-dashboard/) | Chart.js, JS | Interactive dashboard on state population vs. median household income — a rebuild of a CIS 2010 Tableau data-visualization project. |
 | [Instagram Database System](./instagram-database-system/) | MySQL, UML | 3NF relational schema, seed data, and analytical SQL (self-joins, correlated subqueries, window functions) for a photo-sharing platform. |
 | [Library Management Database](./library-management-db/) | MySQL | Members/books/copies/loans schema with overdue detection and availability queries, plus a SQL quick-reference. |
@@ -45,7 +48,7 @@ Data, analytics, and application builds.
 | [assay](./assay/) | Python | A data quality gate that audits its own rules by corrupting data on purpose. 58 tests, zero dependencies. |
 | [omnitwin](./omnitwin/) | Python | A digital twin of a small business: price, ad spend and inventory simulated before you commit. 37 tests, zero dependencies. |
 | [thicket](./thicket/) | Python | Gradient boosted trees written from scratch and diffed against scikit-learn, plus a demo of how preprocessing before the split fakes accuracy. 26 tests. |
-| [Sales Ops Dashboard](./sales-ops-dashboard/) | JS | Sales operations dashboard. |
+| [Sales Ops Dashboard](./sales-ops-dashboard/) | JS | Compare sample bookings against quota and review the sales pipeline, win rates and open opportunities. |
 | [Impossible Gift Machine](./gift-app/) | JS | Gift-picking app. |
 
-Each folder has its own README with methodology, findings, and run instructions.
+Open any folder for its source files. Most include a README with the methods, findings and steps to run the project.
