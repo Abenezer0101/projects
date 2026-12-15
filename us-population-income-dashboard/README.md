@@ -2,7 +2,7 @@
 
 Interactive dashboard exploring the relationship between state population and median household income across the 50 US states + DC. A modern rebuild of a *CIS 2010 — Data Analysis & Visualization* project, originally delivered as Tableau dashboards and stories.
 
-**[▶ Open the live dashboard](https://abenezer0101.github.io/tableau-dashboard-project/us-population-income-dashboard/)** *(GitHub Pages)*
+**[▶ Open the live dashboard](https://abenezer0101.github.io/projects/us-population-income-dashboard/)** *(GitHub Pages)*
 
 ## What it shows
 
